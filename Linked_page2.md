@@ -1,1 +1,1 @@
-Some texting
+Linked_text2
