@@ -1,1 +1,1 @@
-Some text from linked page
+Linked_text1
