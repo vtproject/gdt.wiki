@@ -1,4 +1,4 @@
-## Test file A
+## Some heading
 
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus faucibus molestie nisl. Etiam dictum tincidunt diam. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aliquam erat volutpat. Maecenas aliquet accumsan leo. Pellentesque arcu. Pellentesque sapien. Nulla pulvinar eleifend sem. Cras elementum. Et harum quidem rerum facilis est et expedita distinctio. Quisque porta. Nam quis nulla. Aliquam erat volutpat. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Duis condimentum augue id magna semper rutrum. Aenean placerat. In dapibus augue non sapien. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
